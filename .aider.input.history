@@ -1,0 +1,368 @@
+
+# 2025-11-20 19:08:53.128783
++Code the following app
++```
++**Technical Specification (TS)
++
++Gen Z-Oriented Mobile Application: “VibeSync”**
++
++1. Project Overview
++
++VibeSync is a mobile application designed for Generation Z users (ages 12–27).
++The app combines short-form content creation, event discovery, micro-communities, and AI-powered personalization.
++Primary purpose: help Gen Z connect through shared interests while maintaining privacy, authenticity, and low social pressure.
++
++2. Key Objectives
++
++Provide a safe, inclusive digital space for interest-based communication.
++
++Reduce social pressure compared to traditional social media.
++
++Use AI to personalize content recommendations and simplify content creation.
++
++Enable hybrid online/offline interaction through events and micro-communities.
++
++Support fast, lightweight engagement suitable for short attention spans.
++
++3. Core Features
++3.1 User Profiles
++
++Minimalist profiles: nickname, avatar, interest tags.
++
++Optional bio (max 120 characters).
++
++Privacy modes: Public / Friends Only / Anonymous.
++
++3.2 AI-Assisted Micro-Content
++
++Short video clips (≤15 sec).
++
++AI auto-editing: filters, captions, background music.
++
++Mood-based templates (e.g., “happy”, “study”, “gym”, “aesthetic”).
++
++Voice-to-text and auto-subtitles.
++
++3.3 Interest-Based Micro-Communities (“Hubs”)
++
++Users can join hubs: e.g., “Anime”, “Studying”, “Skincare”, “Tech”, “Aesthetic Fashion”.
++
++Inside each hub:
++
++Chat threads
++
++Micro-events
++
++Content feeds
++
++Collaborations
++
++3.4 Event Discovery
++
++Nearby events: study meetups, art events, gaming nights.
++
++Virtual sessions: livestream classes, music rooms, co-study spaces.
++
++Event filtering by interests and distance.
++
++3.5 AI Recommendation Engine
++
++Suggests:
++
++Communities to join
++
++Events to attend
++
++Users with similar interests
++
++Uses:
++
++Interaction history
++
++Content preferences
++
++Mood tags
++
++3.6 Messaging System
++
++1-to-1 messaging with ephemeral mode (optional deletion after 24 hours).
++
++Group chats within hubs.
++
++Reactions, GIFs, stickers.
++
++3.7 Safety & Moderation
++
++Auto-detection of harmful content.
++
++Manual moderation tools for hub owners.
++
++Reporting system with quick responses.
++
++Verified teens-only areas (optional age verification).
++
++4. Platform Requirements
++4.1 Supported Platforms
++
++iOS 14+
++
++Android 10+
++
++4.2 Technical Stack (Recommended)
++
++Frontend: Flutter or React Native
++
++Backend: Node.js or Go
++
++Database: PostgreSQL + Redis
++
++AI Services:
++
++In-app ML models for content moderation
++
++Cloud-based AI (e.g., OpenAI API) for recommendations & editing
++
++Hosting: AWS / Google Cloud
++
++5. UI/UX Requirements
++
++Modern Gen-Z style: neon gradients, pastel accents, rounded corners.
++
++Focus on visual minimalism and intuitive navigation.
++
++Feed designed for vertical scrolling.
++
++Dark mode by default.
++
++Quick actions: “Record”, “Post”, “Join Hub”, “Find Event”.
++
++6. Performance Requirements
++
++App load time ≤ 2 seconds.
++
++Video processing latency ≤ 1 second for AI edits.
++
++Chat delivery < 300 ms.
++
++Offline mode for drafts and saved posts.
++
++7. Security Requirements
++
++End-to-end encryption for private messages.
++
++OAuth 2.0 and/or social login (Google, Apple).
++
++GDPR/CCPA compliance.
++
++Secure storage for sensitive data (encrypted locally).
++
++8. Monetization Model
++
++Free with optional paid features:
++
++Premium video editing tools
++
++Access to exclusive hubs
++
++Event tickets
++
++Cosmetic avatar items
++
++9. KPIs
++
++Daily Active Users (DAU)
++
++Avg. session length
++
++Hub engagement rate
++
++Event participation
++
++User retention (7-day, 30-day)
++```
++
++Generate an app logo and update the app metadata title and description.
+
+# 2025-11-20 19:08:53.129380
++Code the following app
++```
++**Technical Specification (TS)
++
++Gen Z-Oriented Mobile Application: “VibeSync”**
++
++1. Project Overview
++
++VibeSync is a mobile application designed for Generation Z users (ages 12–27).
++The app combines short-form content creation, event discovery, micro-communities, and AI-powered personalization.
++Primary purpose: help Gen Z connect through shared interests while maintaining privacy, authenticity, and low social pressure.
++
++2. Key Objectives
++
++Provide a safe, inclusive digital space for interest-based communication.
++
++Reduce social pressure compared to traditional social media.
++
++Use AI to personalize content recommendations and simplify content creation.
++
++Enable hybrid online/offline interaction through events and micro-communities.
++
++Support fast, lightweight engagement suitable for short attention spans.
++
++3. Core Features
++3.1 User Profiles
++
++Minimalist profiles: nickname, avatar, interest tags.
++
++Optional bio (max 120 characters).
++
++Privacy modes: Public / Friends Only / Anonymous.
++
++3.2 AI-Assisted Micro-Content
++
++Short video clips (≤15 sec).
++
++AI auto-editing: filters, captions, background music.
++
++Mood-based templates (e.g., “happy”, “study”, “gym”, “aesthetic”).
++
++Voice-to-text and auto-subtitles.
++
++3.3 Interest-Based Micro-Communities (“Hubs”)
++
++Users can join hubs: e.g., “Anime”, “Studying”, “Skincare”, “Tech”, “Aesthetic Fashion”.
++
++Inside each hub:
++
++Chat threads
++
++Micro-events
++
++Content feeds
++
++Collaborations
++
++3.4 Event Discovery
++
++Nearby events: study meetups, art events, gaming nights.
++
++Virtual sessions: livestream classes, music rooms, co-study spaces.
++
++Event filtering by interests and distance.
++
++3.5 AI Recommendation Engine
++
++Suggests:
++
++Communities to join
++
++Events to attend
++
++Users with similar interests
++
++Uses:
++
++Interaction history
++
++Content preferences
++
++Mood tags
++
++3.6 Messaging System
++
++1-to-1 messaging with ephemeral mode (optional deletion after 24 hours).
++
++Group chats within hubs.
++
++Reactions, GIFs, stickers.
++
++3.7 Safety & Moderation
++
++Auto-detection of harmful content.
++
++Manual moderation tools for hub owners.
++
++Reporting system with quick responses.
++
++Verified teens-only areas (optional age verification).
++
++4. Platform Requirements
++4.1 Supported Platforms
++
++iOS 14+
++
++Android 10+
++
++4.2 Technical Stack (Recommended)
++
++Frontend: Flutter or React Native
++
++Backend: Node.js or Go
++
++Database: PostgreSQL + Redis
++
++AI Services:
++
++In-app ML models for content moderation
++
++Cloud-based AI (e.g., OpenAI API) for recommendations & editing
++
++Hosting: AWS / Google Cloud
++
++5. UI/UX Requirements
++
++Modern Gen-Z style: neon gradients, pastel accents, rounded corners.
++
++Focus on visual minimalism and intuitive navigation.
++
++Feed designed for vertical scrolling.
++
++Dark mode by default.
++
++Quick actions: “Record”, “Post”, “Join Hub”, “Find Event”.
++
++6. Performance Requirements
++
++App load time ≤ 2 seconds.
++
++Video processing latency ≤ 1 second for AI edits.
++
++Chat delivery < 300 ms.
++
++Offline mode for drafts and saved posts.
++
++7. Security Requirements
++
++End-to-end encryption for private messages.
++
++OAuth 2.0 and/or social login (Google, Apple).
++
++GDPR/CCPA compliance.
++
++Secure storage for sensitive data (encrypted locally).
++
++8. Monetization Model
++
++Free with optional paid features:
++
++Premium video editing tools
++
++Access to exclusive hubs
++
++Event tickets
++
++Cosmetic avatar items
++
++9. KPIs
++
++Daily Active Users (DAU)
++
++Avg. session length
++
++Hub engagement rate
++
++Event participation
++
++User retention (7-day, 30-day)
++```
++
++Generate an app logo and update the app metadata title and description.
