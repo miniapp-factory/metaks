@@ -1,3 +1,3 @@
-export const title = "Mini App Factory App";
-export const description = "This app was created by the Mini App Factory!";
+export const title = "VibeSync";
+export const description = "A Gen Z oriented mobile app for short-form content, events, and AI-powered personalization.";
 export const url = process.env.NEXT_PUBLIC_URL;
